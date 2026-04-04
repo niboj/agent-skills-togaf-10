@@ -75,3 +75,10 @@ Ces skills sont concues pour etre utilisees ensemble :
 - `togaf-adm-orchestrer-cycle` choisit la bonne phase et maintient la coherence du cycle ;
 - les skills de phase produisent ou structurent les livrables de chaque phase ;
 - `togaf-adm-gerer-exigences` traverse l ensemble du cycle et doit etre mobilisee des qu une exigence nouvelle ou changee apparait.
+
+Le depot contient egalement une famille fine `togaf-adm-*` qui decoupe l ADM par intention operative selon la convention `togaf-adm-[phase-ou-commun]-[verbe]-[objet]`.
+
+- Les skills `togaf-adm-[phase-ou-commun]-[verbe]-[objet]` servent quand il faut executer un sous-travail precis de l ADM, comme cadrer une demande, documenter une architecture existante, analyser des ecarts, preparer une revue ou rediger un plan.
+- Chaque skill `togaf-adm-[phase-ou-commun]-[verbe]-[objet]` doit s appuyer sur `references/phase.md`, citer explicitement ses sources sous `documentation/togaf_standard_architecture_development_method-clean-consolidated/` et signaler si sa couverture est directe ou partielle.
+- Les skills `togaf-adm-*` de phase restent utiles comme point d entree large ou comme orchestration ; les skills `togaf-adm-[phase-ou-commun]-[verbe]-[objet]` sont preferables des que la demande utilisateur est plus fine et actionnable.
+- Les gabarits communs ADM vivent sous `gabarits/` et les exemples d utilisation sous `exemples/togaf-adm/`.
