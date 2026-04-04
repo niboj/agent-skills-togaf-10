@@ -52,3 +52,26 @@ Pour les skills `togaf-documenter-entite-*`, le motif cible est le suivant :
 - `documentation/togaf_standard_architecture_content-clean-consolidated/02-2-togaf-content-framework-and-enterprise-metamodel.md` pour le vocabulaire, les attributs et les relations du metamodel ;
 - `documentation/togaf_standard_architecture_content-clean-consolidated/03-3-architectural-artifacts.md` pour les catalogues, matrices et diagrammes ;
 - un fichier ADM sous `documentation/togaf_standard_architecture_development_method-clean-consolidated/` adapte au domaine de l entite.
+
+## Famille ADM
+
+Le depot contient aussi une famille de skills `togaf-adm-*` orientee execution et automatisation de l ADM avec Codex :
+
+- `togaf-adm-orchestrer-cycle`
+- `togaf-adm-preparer-capacite`
+- `togaf-adm-definir-vision`
+- `togaf-adm-architecture-metier`
+- `togaf-adm-architecture-donnees`
+- `togaf-adm-architecture-applicative`
+- `togaf-adm-architecture-technologique`
+- `togaf-adm-opportunites-solutions`
+- `togaf-adm-planifier-migration`
+- `togaf-adm-gouverner-implementation`
+- `togaf-adm-gerer-changement-architecture`
+- `togaf-adm-gerer-exigences`
+
+Ces skills sont concues pour etre utilisees ensemble :
+
+- `togaf-adm-orchestrer-cycle` choisit la bonne phase et maintient la coherence du cycle ;
+- les skills de phase produisent ou structurent les livrables de chaque phase ;
+- `togaf-adm-gerer-exigences` traverse l ensemble du cycle et doit etre mobilisee des qu une exigence nouvelle ou changee apparait.
