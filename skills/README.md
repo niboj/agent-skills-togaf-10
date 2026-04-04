@@ -2,6 +2,14 @@
 
 Ce dossier contient les skills du depot pour produire, structurer ou verifier des artefacts TOGAF.
 
+## Source de verite documentaire
+
+Pour les skills TOGAF de ce depot :
+
+- `documentation/` est la source de verite pour les contenus TOGAF consolides ;
+- les anciens chemins `doc/` et `docs/` ne doivent plus etre utilises dans les skills TOGAF ;
+- chaque skill TOGAF doit s appuyer sur son `references/entite.md` et sur des fichiers explicites sous `documentation/`.
+
 ## Structure minimale
 
 Chaque skill reside dans un dossier dedie:
@@ -20,6 +28,9 @@ skills/
 - La `description` doit decrire quand utiliser le skill, pas seulement son theme.
 - Le corps du `SKILL.md` doit guider l execution avec des etapes concretes et des controles qualite.
 - Les references doivent contenir le detail source; le `SKILL.md` doit en extraire les consignes utiles a l activation et a l execution.
+- Chaque `references/entite.md` doit inclure des `Sources documentaires de reference` explicites sous `documentation/`.
+- La tracabilite demandee par le `SKILL.md` doit renvoyer au minimum vers `references/entite.md` et vers un ou plusieurs fichiers TOGAF pertinents sous `documentation/`.
+- Les relations, attributs et artefacts mentionnes dans une skill doivent rester coherents avec le metamodel et les artefacts TOGAF consolides du depot.
 
 ## Gabarit recommande
 
@@ -32,3 +43,12 @@ Un skill de ce depot devrait couvrir au minimum:
 5. Controles qualite
 6. Sortie attendue
 7. Cas limites ou points d attention
+
+## Motif de reference recommande
+
+Pour les skills `togaf-documenter-entite-*`, le motif cible est le suivant :
+
+- `references/entite.md` comme reference locale immediate ;
+- `documentation/togaf_standard_architecture_content-clean-consolidated/02-2-togaf-content-framework-and-enterprise-metamodel.md` pour le vocabulaire, les attributs et les relations du metamodel ;
+- `documentation/togaf_standard_architecture_content-clean-consolidated/03-3-architectural-artifacts.md` pour les catalogues, matrices et diagrammes ;
+- un fichier ADM sous `documentation/togaf_standard_architecture_development_method-clean-consolidated/` adapte au domaine de l entite.

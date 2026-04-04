@@ -2,21 +2,21 @@
 
 ## Portee
 
-Ces instructions s'appliquent a tout le depot.
+Ces instructions s appliquent a tout le depot.
 
 ## Objectif du depot
 
-- Maintenir des skills Markdown reutilisables autour de TOGAF.
-- Privilegier un contenu clair, stable et facile a reprendre par d'autres agents.
+- Maintenir une bibliotheque de skills Markdown reutilisables orientees creation et maintenance de skills.
+- Privilegier un contenu clair, stable et portable vers Codex ou d autres runtimes compatibles Agent Skills.
 - Conserver une structure simple par skill, avec un dossier dedie sous `skills/`.
 
 ## Regles de travail
 
 - Avant de modifier un skill, lire au minimum le `SKILL.md` du dossier concerne et les references directement liees a la demande.
-- Preserver les conventions deja visibles dans le depot: nommage `togaf-documenter-entite-*`, documentation en francais, structure Markdown simple.
+- Preserver les conventions deja visibles dans le depot: nommage stable, structure Markdown simple, responsabilite unique par skill.
 - Limiter les changements au perimetre utile. Ne pas refactorer plusieurs skills sans besoin explicite.
 - Ne pas introduire de format proprietaire ou de generation complexe quand un fichier Markdown suffit.
-- Si une regle locale est ajoutee plus bas dans l'arborescence, elle prime sur ce fichier pour son sous-dossier.
+- Si une regle locale est ajoutee plus bas dans l arborescence, elle prime sur ce fichier pour son sous-dossier.
 
 ## Serie d agents pour la redaction de skills
 
@@ -25,7 +25,7 @@ Utiliser ces roles comme chaine de travail quand la demande porte sur la creatio
 ### 1. Agent Analyse Source
 
 - Mission: lire les articles de reference, la documentation source et les artefacts du depot.
-- Declenchement: quand un skill doit etre base sur une norme, une methode ou une source externe.
+- Declenchement: quand un skill doit etre base sur une norme, une methode, une documentation interne ou une source externe.
 - Livrable: une synthese des concepts stables, des termes obligatoires, des risques d interpretation et des references a reutiliser.
 - Regles: extraire uniquement ce qui influence le contenu du skill; signaler les zones ambigues; citer les sources de travail dans la synthese.
 - Skills a utiliser en priorite:
@@ -47,7 +47,7 @@ Utiliser ces roles comme chaine de travail quand la demande porte sur la creatio
 - Mission: ecrire ou optimiser le champ `description` du `SKILL.md`.
 - Declenchement: quand le skill ne se declenche pas assez bien ou risque de se declencher trop souvent.
 - Livrable: une description concise orientee activation.
-- Regles: utiliser une formulation imperative du type "Utiliser ce skill quand..."; viser quelques phrases; couvrir les formulations utilisateur probables; rester sous la limite du format.
+- Regles: utiliser une formulation du type "Utiliser ce skill quand..."; viser quelques phrases; couvrir les formulations utilisateur probables.
 - Skills a utiliser en priorite:
   - `skill-creator` pour optimiser le champ `description` en fonction de l intention utilisateur et du bon perimetre d activation.
   - `documentation-redaction-informationnelle` pour reformuler une description trop technique, trop floue ou trop longue.
@@ -116,20 +116,22 @@ Utiliser ces roles comme chaine de travail quand la demande porte sur la creatio
 ## Regles specifiques aux skills de ce depot
 
 - Les `SKILL.md` doivent expliciter quand utiliser le skill, pas seulement ce qu il couvre.
-- La description doit favoriser le declenchement sur l intention utilisateur, y compris lorsque l utilisateur ne nomme pas exactement l entite TOGAF.
-- La procedure doit inclure une validation minimale: completude des attributs, coherence des relations, tracabilite et chemin de depot.
+- Les skills portables doivent etre redigees en anglais sauf besoin local explicite.
+- La description doit favoriser le declenchement sur l intention utilisateur.
+- La procedure doit inclure une validation minimale de completude, coherence et tracabilite.
 - Les references `references/*.md` portent le detail; le `SKILL.md` doit en remonter les contraintes decisives pour eviter une execution trop generique.
-- Ne pas ajouter `scripts/` sans justification explicite. Ce depot est principalement documentaire.
+- Ne pas ajouter `scripts/` sans justification explicite. Les scripts doivent etre non interactifs.
+- Les utilitaires et gabarits de depot vivent hors des skills, dans `utilitaires/`, `gabarits/`, `references/` et `exemples/`.
 
-## Structure attendue d'un skill
+## Structure attendue d un skill
 
 - Un dossier sous `skills/` avec un nom explicite et stable.
-- Un fichier `SKILL.md` qui decrit le but, le contexte d'usage, la procedure et la sortie attendue.
-- Des fichiers de reference dans `references/` seulement si necessaires a l'execution du skill.
+- Un fichier `SKILL.md` qui decrit le but, le contexte d usage, la procedure et la sortie attendue.
+- Des fichiers de reference dans `references/` seulement si necessaires a l execution du skill.
 
 ## Regles de redaction
 
-- Rediger en francais, avec un ton institutionnel et des phrases courtes.
+- Rediger dans la langue principale du depot avec un ton stable et explicite.
 - Produire des instructions actionnables et verifiables.
 - Eviter les doublons entre `README.md`, `skills/README.md`, `SKILL.md` et les references.
 - Preferer le Markdown brut, lisible sans rendu particulier.
