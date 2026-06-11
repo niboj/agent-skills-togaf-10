@@ -97,6 +97,70 @@ Les skills `skill-*` aident a faire evoluer la bibliotheque elle-meme :
 - `skill-depuis-artefact`
 - `skill-exemple`
 
+## Agents Copilot VS Code
+
+Le depot fournit aussi des agents Copilot personnalisables sous `.github/agents/`. Ces fichiers `.agent.md` permettent de selectionner des personas TOGAF dans Copilot Chat ou Agent Mode dans VS Code.
+
+Deux niveaux d agents sont disponibles :
+
+- des agents specialises par domaine, par exemple `vision-architect`, `business-architect`, `data-architect`, `application-architect`, `technology-architect`, `requirements-architect`, `transformation-architect`, `governance-architect`, `documentation-curator` et `terminology-guardian` ;
+- des agents coordinateurs pour piloter les premieres phases ADM : `togaf-early-cycle-coordinator`, `togaf-phase-0-coordinator`, `togaf-phase-1-coordinator` et `togaf-phase-2-coordinator`.
+
+Les coordinateurs ne remplacent pas les agents specialises. Ils servent a qualifier la demande, choisir les agents utiles, preparer les delegations et consolider les resultats.
+
+### Exemples d utilisation
+
+Pour cadrer une demande qui couvre les premieres phases ADM :
+
+```text
+Utilise togaf-early-cycle-coordinator pour analyser cette demande d architecture, determiner la phase active, proposer les agents a mobiliser et lister les livrables attendus.
+```
+
+Pour preparer la phase preliminaire :
+
+```text
+Utilise togaf-phase-0-coordinator pour verifier si la capacite d architecture est prete: principes, gouvernance, roles, contraintes initiales et structure documentaire.
+```
+
+Pour produire une vision d architecture :
+
+```text
+Utilise togaf-phase-1-coordinator pour cadrer la vision du service Gestion des secrets: objectifs, benefices, parties prenantes, contraintes, hypotheses, exigences initiales et decisions de cadrage.
+```
+
+Pour produire l architecture d affaires :
+
+```text
+Utilise togaf-phase-2-coordinator pour produire l architecture d affaires cible du service Gestion des secrets, avec capacites, services d affaires, processus, roles, exigences metier, ecarts et impacts preliminaires.
+```
+
+Pour travailler directement avec un agent specialise :
+
+```text
+Utilise business-architect pour creer une fiche de capacite pour gerer les secrets applicatifs. Verifie les doublons, distingue capacite et application, puis propose les exigences metier associees.
+```
+
+```text
+Utilise governance-architect pour identifier les decisions, risques, controles et derogations manquants dans cette page.
+```
+
+```text
+Utilise documentation-curator pour verifier la conformite de cette page avec AGENTS.MD, les chemins du depot et les conventions Markdown.
+```
+
+```text
+Utilise terminology-guardian pour harmoniser les termes francais, les sigles, les titres et les libelles de ce contenu.
+```
+
+### Flux recommande avec agents
+
+1. Utiliser `togaf-early-cycle-coordinator` si la phase ADM n est pas claire.
+2. Utiliser `togaf-phase-0-coordinator` pour stabiliser gouvernance, principes, roles et structure.
+3. Utiliser `togaf-phase-1-coordinator` pour produire la vision et les exigences initiales.
+4. Utiliser `togaf-phase-2-coordinator` pour structurer l architecture d affaires.
+5. Utiliser `documentation-curator` pour verifier la coherence documentaire.
+6. Utiliser `terminology-guardian` pour harmoniser le vocabulaire.
+
 ## Workflow recommande
 
 1. Partir d une source TOGAF, d un artefact reel ou d un besoin recurrent.
